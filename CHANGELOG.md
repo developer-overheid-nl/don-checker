@@ -1,5 +1,12 @@
 # @developer-overheid-nl/don-checker
 
+## 1.5.1
+
+### Patch Changes
+
+- 8ef142c: Update `@geonovum/standards-checker` to 1.5.2, a dependency maintenance release. The CLI and the web app behave exactly as before;
+  the checked requirements and their results don't change.
+
 ## 1.5.0
 
 ### Minor Changes
